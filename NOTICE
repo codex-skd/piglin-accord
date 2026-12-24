@@ -1,0 +1,14 @@
+Piglin Accord
+=============
+
+Piglin Accord is a port of Sapience (Minecraft 1.20.1, Forge) by the_infamous_1 to newer
+Minecraft versions. The code and data are modified (renamed and ported to the new APIs).
+Licensed under the MIT License (see LICENSE).
+Original source: https://github.com/Thelnfamous1/Sapience
+
+Copyright (c) 2023 Infamous (Sapience)
+Copyright (c) 2026 Stalking Dragons (port)
+
+Third-party material:
+- Piglin eating animation: per the Sapience page, based on Player Eating Animation by
+  tallestred (https://github.com/seymourimadeit/PlayerEatingAnimationMod), The Unlicense.
